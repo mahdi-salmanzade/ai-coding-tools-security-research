@@ -1,0 +1,10 @@
+.DS_Store
+
+# Vendor artifacts and extracted application code
+*.app
+*.dmg
+*.img
+*.tgz
+app_asar/
+analysis/
+node_modules/
